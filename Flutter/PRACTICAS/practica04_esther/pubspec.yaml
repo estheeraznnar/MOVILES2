@@ -1,0 +1,12 @@
+name: practica04_esther
+description: Practica de login y paso de datos.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.47.9 <3.48.0'
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  uses-material-design: true
