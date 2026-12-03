@@ -7,11 +7,13 @@ class RickMortyProvider extends ChangeNotifier {
   final url = 'rickandmortyapi.com';
   List<Personaje> personajes = [];
 
-  Future<void> obtenerPersonajes() async {
-    final result = await http.get(Uri.https(url, "/api/character"));
+  Future<void> obtenerPersonajes(int pagina) async {
+    final result = await http.get(Uri.https(url, "/api/character",{
+      'page': pagina.toString(),
+    }));
     final response = personajeResponseFromJson(result.body);
     // Añado los 20 personajes a la lista
-    personajes.addAll(response.results);
+    personajes.addAll(response.results!);
     notifyListeners();
   }
 
