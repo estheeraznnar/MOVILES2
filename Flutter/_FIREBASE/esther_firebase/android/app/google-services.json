@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1000073267277",
+    "project_id": "flirefluter-dam",
+    "storage_bucket": "flirefluter-dam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000073267277:android:6a4f65307775bd9e0b7404",
+        "android_client_info": {
+          "package_name": "org.iesch.esther_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG5sQX3QlejFfP_iuq7kqRhYws3FapXhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
